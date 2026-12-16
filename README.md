@@ -2,6 +2,8 @@
 
 I'm learning front-end development by building browser games and interactive websites. I enjoy working on the parts people actually use: menus, mobile controls, and multiplayer rooms.
 
+[View my portfolio](https://usman-front-end-portfolio.steelybough.chatgpt.site/)
+
 ## Featured projects
 
 | Project | What it does | Links |
